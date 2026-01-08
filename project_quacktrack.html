@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuackTrack | Christian Lencsak</title>
+    <meta name="description" content="QuackTrack - AI-Powered Job Search Assistant.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">CL</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Internships</a></li>
+            <li><a href="index.html#projects" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="spacer" style="height: 80px;"></div>
+
+    <section class="section">
+        <div class="container">
+            <a href="index.html#projects"
+                style="display: inline-block; margin-bottom: 2rem; color: var(--accent-primary);">
+                ← Back to Projects
+            </a>
+
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>QuackTrack - AI-Powered Job Search Assistant</h3>
+                    <span class="company">ADP Prompt & Most Innovative Award Winner</span>
+                </div>
+
+                <div class="project-image-placeholder" style="margin-bottom: 2rem; border-radius: 8px;">
+                    <!-- Placeholder: You can update with a screenshot later -->
+                    <div class="placeholder-box">
+                        <p>QuackTrack Screenshot</p>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <div class="links-section"
+                        style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                        <h4 style="margin-bottom: 1rem;">Project Links:</h4>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://devpost.com/software/quacktrack-5jgwnh" target="_blank" class="cta-button"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem;">
+                                <i class="fas fa-trophy"></i> Devpost
+                            </a>
+                            <a href="https://github.com/christianLencsak7/QuackTrack-Stevens-Hackathon-2025"
+                                target="_blank" class="cta-button secondary"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; margin-bottom: 0;">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="role-description"
+                        style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">
+                        <strong style="color: var(--text-primary);">Simplifying the Job Hunt.</strong><br><br>
+                        QuackTrack is a full-stack AI-driven platform built to assist college students in overcoming the
+                        challenges of the job search process. By simplifying resume refinement and interview
+                        preparation, we help students land their dream roles.
+                    </p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Inspiration</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            As students ourselves, we encountered several obstacles when trying to find the right job,
+                            refine our resumes, and prepare for interviews. QuackTrack is designed to simplify and guide
+                            users through these stages by providing AI-driven recommendations and actionable feedback.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Features</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.5rem;">
+                            <li><strong>AI-Driven Job Matching:</strong> Analyzes your resume and uses the Empllo API to
+                                find the most relevant job listings.</li>
+                            <li><strong>Application Guidance:</strong> Offers step-by-step guidance on how to apply for
+                                your ideal roles.</li>
+                            <li><strong>Interview Simulations:</strong> Simulates both behavioral and technical
+                                interviews with AI-generated detailed feedback.</li>
+                            <li><strong>Personalized Recommendations:</strong> Provides actionable feedback to improve
+                                resume and interview techniques.</li>
+                        </ul>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">How We Built It</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            The frontend was developed using <strong>React</strong> and <strong>Node.js</strong> to
+                            create an interactive 5-page interface. The backend was built with <strong>Flask
+                                (Python)</strong> to scrape job listings from LinkedIn, Glassdoor, and Indeed, and to
+                            generate mock interview questions.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Challenges & Lessons Learned
+                        </h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            One of the main challenges was unifying the frontend design across two developers. It took
+                            additional effort to align the UI for a consistent look. Throughout the project, we expanded
+                            our technical skill sets—two members learned React for the first time, while others focused
+                            on Flask and backend data processing.
+                        </p>
+                    </div>
+
+                    <h4 style="margin-bottom: 1rem; color: var(--text-primary);">Technologies Use:</h4>
+                    <div class="tags" style="margin-bottom: 2rem;">
+                        <span>React</span><span>Node.js</span><span>Flask</span><span>Python</span><span>Empllo
+                            API</span><span>Web Scraping</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">+1 (201)-509-9151<br>
+                clencsak7@gmail.com<br>
+                &copy; 2025 Christian Lencsak.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

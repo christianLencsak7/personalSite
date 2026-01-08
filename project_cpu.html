@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-bit CPU | Christian Lencsak</title>
+    <meta name="description" content="Design and implementation of a custom 8-bit CPU architecture.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">CL</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Internships</a></li>
+            <li><a href="index.html#projects" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="spacer" style="height: 80px;"></div>
+
+    <section class="section">
+        <div class="container">
+            <a href="index.html#projects"
+                style="display: inline-block; margin-bottom: 2rem; color: var(--accent-primary);">
+                ← Back to Projects
+            </a>
+
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>8-bit CPU Architecture</h3>
+                    <span class="company">"Charlie Kirk Ponyta Unit"</span>
+                </div>
+
+                <div class="project-image-placeholder" style="margin-bottom: 2rem; border-radius: 8px;">
+                    <div class="placeholder-box">
+                        <p>CPU Diagram / Logisim Screenshot</p>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <div class="links-section"
+                        style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                        <h4 style="margin-bottom: 1rem;">Project Links:</h4>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://github.com/christianLencsak7/CPUProject/tree/main" target="_blank"
+                                class="cta-button secondary"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; margin-bottom: 0;">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="role-description"
+                        style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">
+                        <strong style="color: var(--text-primary);">Carrying the flame of Computer
+                            Architecture.</strong><br><br>
+                        Designed and simulated a custom 8-bit CPU architecture from scratch using Logisim Evolution,
+                        complete with a custom Python assembler. This project involved constructing the full datapath,
+                        including the Register File, ALU, and Control Unit, and defining a custom Instruction Set
+                        Architecture (ISA).
+                    </p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">My Contributions</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.5rem;">
+                            <li><strong>Assembler Development:</strong> Created a Python-based assembler to convert
+                                custom assembly code into machine code and generate image files for memory.</li>
+                            <li><strong>Instruction Set Design:</strong> Defined the logic for ADD, SUB, LDR, and STR
+                                instructions.</li>
+                            <li><strong>Documentation:</strong> Co-authored the user manual and architecture
+                                documentation.</li>
+                            <li><strong>Extra Credit:</strong> Implemented data/text segment recognition in the
+                                assembler.</li>
+                        </ul>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Architecture Overview</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            The CPU features <strong>4 general-purpose registers (X0-X3)</strong> and operates on an
+                            8-bit machine code format. We prioritized a streamlined design with four core instructions:
+                        </p>
+                        <ul class="feature-list" style="margin-bottom: 1.5rem;">
+                            <li><strong>ADD:</strong> Sums two registers.</li>
+                            <li><strong>SUB:</strong> Subtracts one register from another.</li>
+                            <li><strong>LDR (Load):</strong> Loads data from memory into a register.</li>
+                            <li><strong>STR (Store):</strong> Stores data from a register into memory.</li>
+                        </ul>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">How It Works</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            The system uses a custom python assembler (`assembler_for_pc.py`) to parse `.txt` files
+                            containing assembly code. It generates memory images that are loaded into the
+                            <strong>Instruction Memory</strong> and <strong>Data Memory</strong> RAM modules within
+                            Logisim Evolution. The simulation then cycles through the instructions, executing the logic
+                            defined in our Control Unit and ALU.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Machine Code Format</h4>
+                        <div
+                            style="overflow-x: auto; margin-bottom: 1.5rem; background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px;">
+                            <table
+                                style="width: 100%; border-collapse: collapse; color: var(--text-secondary); text-align: left;">
+                                <thead>
+                                    <tr style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                        <th style="padding: 0.5rem;">Instruction</th>
+                                        <th style="padding: 0.5rem;">OpCode (Bits 6-7)</th>
+                                        <th style="padding: 0.5rem;">Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="padding: 0.5rem;">ADD</td>
+                                        <td style="padding: 0.5rem;">00</td>
+                                        <td style="padding: 0.5rem;">Rn, Rm -> Rd</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 0.5rem;">SUB</td>
+                                        <td style="padding: 0.5rem;">01</td>
+                                        <td style="padding: 0.5rem;">Rn, Rm -> Rd</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 0.5rem;">LOAD</td>
+                                        <td style="padding: 0.5rem;">10</td>
+                                        <td style="padding: 0.5rem;">Rn, Imm -> Rd</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 0.5rem;">STORE</td>
+                                        <td style="padding: 0.5rem;">11</td>
+                                        <td style="padding: 0.5rem;">Rn, Imm -> Rd</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </div>
+
+                    <h4 style="margin-bottom: 1rem; color: var(--text-primary);">Technologies Use:</h4>
+                    <div class="tags" style="margin-bottom: 2rem;">
+                        <span>Python</span><span>Logisim Evolution</span><span>Assembly</span><span>Computer
+                            Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">+1 (201)-509-9151<br>
+                clencsak7@gmail.com<br>
+                &copy; 2025 Christian Lencsak.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

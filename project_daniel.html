@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.A.N.I.E.L. | Christian Lencsak</title>
+    <meta name="description" content="D.A.N.I.E.L. - The Runaway Alarm Clock Project.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">CL</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Internships</a></li>
+            <li><a href="index.html#projects" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="spacer" style="height: 80px;"></div>
+
+    <section class="section">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html#projects"
+                style="display: inline-block; margin-bottom: 2rem; color: var(--accent-primary);">
+                ← Back to Projects
+            </a>
+
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>D.A.N.I.E.L. - The Runaway Alarm Clock</h3>
+                    <span class="company">MakeNJIT 2025 - 3rd Place</span>
+                </div>
+
+                <div class="project-image-placeholder" style="margin-bottom: 2rem; border-radius: 8px;">
+                    <img src="daniel_pic.png" alt="Daniel picture">
+                </div>
+
+                <div class="card-body">
+                    <div class="links-section"
+                        style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                        <h4 style="margin-bottom: 1rem;">Project Links:</h4>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://devpost.com/software/d-a-n-i-e-l" target="_blank" class="cta-button"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem;">
+                                <i class="fas fa-trophy"></i> Devpost
+                            </a>
+                            <a href="https://github.com/christianLencsak7/D.A.N.I.E.L.-MakeNJIT3rdPlaceWinner"
+                                target="_blank" class="cta-button secondary"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; margin-bottom: 0;">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=eaUMDYOciiI&ab_channel=JunoDelaCruz"
+                                target="_blank" class="cta-button"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; background: #FF0000; border-color: #FF0000;">
+                                <i class="fab fa-youtube"></i> Demo Video
+                            </a>
+                        </div>
+                    </div>
+                    <p class="role-description"
+                        style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">
+                        <strong style="color: var(--text-primary);">"Don’t Attempt Napping, I’m Everywhere,
+                            Loser!"</strong><br><br>
+                        Hard to wake up in the morning? We made an alarm clock that runs away when the alarm goes off so
+                        that you have to get out of bed and chase it. Meet <strong>D.A.N.I.E.L.</strong>, your new
+                        worst enemy in the morning, but your best friend for productivity.
+                    </p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Inspiration</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            The main source of inspiration was simply that most of our group struggles to get up in the
+                            morning. Inspired by robotics and the idea of a silly yet effective solution, we created
+                            DANIEL. It’s hectic, chaotic, and an entertaining way to ensure you actually wake up.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">How It Works</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            DANIEL is an LCD-displaying, button-controlled, obstacle-dodging alarm bot. When the alarm
+                            triggers, it runs away, forcing you to utilize your agility to catch it and turn it off. We
+                            circumnavigated space constraints on the bot by offloading the controls to a custom mobile
+                            app built with Blynk and an ESP32.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Challenges We Overcame</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            We faced significant hurdles, notably powering the DC motors as the Arduino's 5V output
+                            wasn't sufficient. With limited electrical engineering experience and our team size reduced
+                            midway, we researched and implemented relay modules to bridge the power gap. We also
+                            navigated complex software bugs in syncing the ESP32 and Arduino Uno via serial
+                            communication.
+                        </p>
+
+                        <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">What I Learned</h4>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            I personally handled the <strong>ESP32-to-Arduino communication</strong>, button logic, and
+                            software integration. Learning to bridge hardware logic with a mobile app pushed my
+                            technical skills significantly. Beyond code, this project taught me how to communicate,
+                            solder under pressure, and problem-solve in an interdisciplinary team.
+                        </p>
+                    </div>
+
+                    <h4 style="margin-bottom: 1rem; color: var(--text-primary);">Key Technologies:</h4>
+                    <div class="tags" style="margin-bottom: 2rem;">
+                        <span>Arduino Uno</span><span>ESP32</span><span>Blynk App</span><span>C++</span><span>Relay
+                            Modules</span><span>Ultrasonic Sensors</span>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">+1 (201)-509-9151<br>
+                clencsak7@gmail.com<br>
+                &copy; 2025 Christian Lencsak.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
