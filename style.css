@@ -661,7 +661,45 @@ footer {
     .about-grid {
         grid-template-columns: 1fr;
     }
+
+    .project-gallery-grid {
+        grid-template-columns: 1fr;
+        /* Stack on mobile */
+    }
 }
+
+/* Project Gallery Grid */
+.project-gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.project-gallery-grid .project-image-placeholder {
+    height: 200px;
+    /* Fixed height for consistency */
+    border-radius: 8px;
+    /* Rounded corners */
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-gallery-grid .project-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-gallery-grid .placeholder-box {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.03);
+}
+
 
 /* JLR Gallery */
 .jlr-gallery {
