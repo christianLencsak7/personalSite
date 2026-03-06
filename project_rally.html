@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rally | Christian Lencsak</title>
+    <meta name="description" content="Rally - AI-Powered Social Calendar PWA built at QuackHacks 2026.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">CL</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Internships</a></li>
+            <li><a href="index.html#projects" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="spacer" style="height: 80px;"></div>
+
+    <section class="section">
+        <div class="container">
+            <a href="index.html#projects"
+                style="display: inline-block; margin-bottom: 2rem; color: var(--accent-primary);">
+                ← Back to Projects
+            </a>
+
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>Rally — AI-Powered Social Calendar PWA</h3>
+                    <span class="company">QuackHacks 2026</span>
+                </div>
+
+                <div class="project-gallery-grid">
+                    <div class="project-image-placeholder">
+                        <img src="images/rally1.png" alt="Rally app screenshot">
+                    </div>
+                    <div class="project-image-placeholder">
+                        <img src="images/rally2.png" alt="Rally app screenshot">
+                    </div>
+                    <div class="project-image-placeholder">
+                        <img src="images/rally3.png" alt="Rally app screenshot">
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <div class="links-section"
+                        style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                        <h4 style="margin-bottom: 1rem;">Project Links:</h4>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://devpost.com/software/rally-yd6o8n" target="_blank" class="cta-button"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem;">
+                                <i class="fas fa-trophy"></i> Devpost
+                            </a>
+                            <a href="https://github.com/christianLencsak7/QuackHacks2026" target="_blank"
+                                class="cta-button secondary"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; margin-bottom: 0;">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://quackhacks2026-git-main-christian-lencsaks-projects.vercel.app"
+                                target="_blank" class="cta-button"
+                                style="font-size: 0.9rem; padding: 0.5rem 1.5rem; background: #6c47ff; border-color: #6c47ff;">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="role-description"
+                        style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8;">
+                        <strong style="color: var(--text-primary);">Stop screenshotting. Start going.</strong><br><br>
+                        We've all done it. You see a cool event on TikTok or Instagram, screenshot it, and then
+                        completely forget about it. Rally fixes that. Upload the screenshot and
+                        <strong>Google Gemini</strong> pulls out the event name, date, time, and location automatically,
+                        adding it straight to your personal calendar.
+                    </p>
+                    <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">Features</h4>
+                    <ul class="feature-list" style="margin-bottom: 1.5rem;">
+                        <li><strong>Screenshot to Calendar:</strong> Upload any event screenshot and Gemini extracts
+                            the name, date, time, and location automatically.</li>
+                        <li><strong>Native Share Integration:</strong> Share directly from TikTok or Instagram using
+                            the Web Share Target API, no need to open a browser.</li>
+                        <li><strong>Calendar and List View:</strong> Full interactive schedule with
+                            drag-to-reschedule,
+                            inline editing, and deletion.</li>
+                        <li><strong>Verification Step:</strong> Review and edit the AI-extracted details before
+                            anything gets saved.</li>
+                        <li><strong>Terminal Extraction Log:</strong> Live console-style output while Gemini
+                            processes the image.</li>
+                    </ul>
+
+                    <h4 style="color: var(--accent-primary); margin-bottom: 0.5rem;">How We Built It</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        The frontend is <strong>React</strong> and <strong>Next.js</strong> with
+                        <strong>Tailwind CSS</strong>, deployed as a PWA on <strong>Vercel</strong>. On the backend
+                        we used <strong>Python FastAPI</strong> for the API routes with <strong>Supabase</strong>
+                        handling auth and the database. For the share flow, a <strong>Service Worker</strong>
+                        intercepts the Web Share Target request, stores the image file in
+                        <strong>IndexedDB</strong>,
+                        and the React app picks it up and runs it through <strong>Gemini</strong> automatically.
+                    </p>
+                </div>
+
+                <h4 style="margin-bottom: 1rem; color: var(--text-primary);">Key Technologies:</h4>
+                <div class="tags" style="margin-bottom: 2rem;">
+                    <span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Google
+                        Gemini</span><span>Supabase</span><span>FastAPI</span><span>PWA</span><span>Vercel</span><span>TypeScript</span>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">+1 (201)-509-9151<br>
+                clencsak7@gmail.com<br>
+                &copy; 2025 Christian Lencsak.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
