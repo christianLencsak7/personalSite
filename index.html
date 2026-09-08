@@ -4,170 +4,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Christian Lencsak | Portfolio</title>
-    <meta name="description"
-        content="Portfolio of Christian Lencsak - Software Validation, Cybersecurity, and Web Development.">
-    <link rel="stylesheet" href="style.css">
+    <title>Christian's Portfolio | AWGE OS</title>
+    <meta name="description" content="Portfolio of Christian Lencsak - Computer Science, Software Validation, and AI.">
+    <link rel="stylesheet" href="awge.css?v=8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Rubik+Mono+One&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="experience.html">Internships</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+    <!-- Master CRT Television Wrapper -->
+    <div id="tv-master-wrapper">
+        <!-- Physical Outer TV Bezel Frame Overlay (Cleaned, No Logo) -->
+        <div class="awge-tube-border"></div>
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="glitch-text" data-text="Christian Lencsak">Christian Lencsak</h1>
-            <p class="subtitle">Computer Science Portfolio</p>
-            <p class="tagline">Hey! I'm currently a third year at Stevens Institute of Technology pursuing my bachelors
-                in Computer Science. This is a website to demonstrate my internships, projects and contact information.
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="cta-button secondary">Projects</a>
-                <div class="primary-buttons">
-                    <a href="Resumes/Christian_Lencsak_Updated_Resume__2_.pdf" class="cta-button"
-                        target="_blank">Resume</a>
-                    <a href="experience.html" class="cta-button">Internships</a>
-                    <a href="about.html" class="cta-button">About Me</a>
-                    <a href="contact.html" class="cta-button">Contact Info</a>
+        <!-- Inside Cathode Ray Tube Viewport -->
+        <div class="crt-tube-viewport">
+
+            <!-- ===================================================================
+                 SCREEN 1: LANDING SCREEN (Soft White Grain + Halftone Logo)
+                 =================================================================== -->
+            <div id="landing-screen" role="region" aria-label="CRT Television Start Screen">
+                <!-- Soft White Analog TV Grain Canvas -->
+                <canvas id="tv-static-canvas"></canvas>
+
+                <!-- CRT Scanlines and Tube Glow Overlays -->
+                <div class="landing-scanlines"></div>
+                <div class="landing-glass-glow"></div>
+
+                <!-- Centered Landing Content -->
+                <div class="landing-content">
+                    <!-- Halftone Typography: "Christian's Portfolio" -->
+                    <div class="awge-title-wrapper">
+                        <canvas id="halftone-logo-canvas" width="960" height="280" alt="Christian's Portfolio Halftone Logo"></canvas>
+                    </div>
+
+                    <!-- Clean Arcade Start Prompt -->
+                    <div class="landing-start">
+                        <h2 id="landing-start-button" class="landing-start-text">
+                            <span class="landing-start-arrow">&#8250;</span>
+                            <button class="press-start-btn" aria-label="Press Start to enter portfolio">PRESS START</button>
+                        </h2>
+                    </div>
+
+                    <!-- Copyright Notice -->
+                    <div class="landing-copyright">
+                        <h2 class="landing-copyright-text">&#169;&nbsp;&nbsp;2026&nbsp;&nbsp;CHRISTIAN'S PORTFOLIO</h2>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="hero-visual">
-            <div class="glowing-orb"></div>
-        </div>
-    </header>
 
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <!-- Rally Project -->
-                <a href="project_rally.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/rally3.png" alt="Rally app screenshot">
-                    </div>
-                    <div class="card-content">
-                        <h3>Rally — AI Social Calendar</h3>
-                        <span class="badge">QuackHacks 2026</span>
-                        <p>
-                            Rally converts TikTok and Instagram event screenshots into
-                            calendar entries using Google Gemini AI, built as a PWA in under 24 hours.
-                        </p>
-                        <div class="tags">
-                            <span>React</span><span>Next.js</span><span>Google Gemini</span><span>PWA</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
+            <!-- ===================================================================
+                 SCREEN 2: AWGE DESKTOP OS (Heavy TV Static + 3D Spinning Icons)
+                 =================================================================== -->
+            <div id="desktop-screen" class="hidden" role="region" aria-label="AWGE Desktop OS">
+                <!-- Heavier Buzzing Analog Static Canvas in Background -->
+                <canvas id="desktop-static-canvas"></canvas>
+                <div class="desktop-scanlines"></div>
+                <div class="desktop-vignette"></div>
 
-                <!-- D.A.N.I.E.L. Project -->
-                <a href="project_daniel.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/danielPic.png" alt="Daniel picture">
-                    </div>
-                    <div class="card-content">
-                        <h3>D.A.N.I.E.L. - Runaway Alarm Clock</h3>
-                        <span class="badge">MakeNJIT 2025 - 3rd Place</span>
-                        <p>
-                            "Don’t Attempt Napping, I’m Everywhere, Loser!" is an alarm clock that runs away from you
-                            when it sets off. Built at MakeNJIT 2025.
-                        </p>
+                <!-- Desktop Layout Window Container -->
+                <div class="awge-desktop-layout">
 
-                        <div class="tags">
-                            <span>Arduino</span><span>ESP32</span><span>IoT</span><span>C++</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
+                    <!-- Main Silver OS Window (Matching AWGE Reference) -->
+                    <div class="awge-os-window">
+                        <div class="awge-window-scanlines"></div>
 
-                <!-- QuackTrack Project -->
-                <a href="project_quacktrack.html" class="card project-card"
-                    style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/quackTrack.png" alt="QuackTrack picture">
-                    </div>
-                    <div class="card-content">
-                        <h3>QuackTrack - AI Job Search Helper</h3>
-                        <span class="badge">QuackHacks 2025</span>
-                        <p>
-                            Full-stack AI platform simplifying the job search. Features AI-powered job matching,
-                            automated resume feedback, and realistic interview simulations.
-                        </p>
-                        <div class="tags">
-                            <span>React</span><span>Flask</span><span>AI/ML</span><span>Web Scraping</span>
+                        <!-- Top Title Bar -->
+                        <div class="awge-window-navbar">
+                            <span class="awge-window-logo">CHRISTIAN</span>
+                            <div class="awge-window-controls">
+                                <span class="awge-win-ctrl-btn">_</span>
+                                <span class="awge-win-ctrl-btn">&#9633;</span>
+                                <span class="awge-win-ctrl-btn">&#10005;</span>
+                            </div>
                         </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
 
-                <!-- 8-bit CPU Project -->
-                <a href="project_cpu.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/cpuPic.png" alt="CPU picture">
-                    </div>
-                    <div class="card-content">
-                        <h3>8-bit CPU Built from Scratch</h3>
-                        <span class="badge">Computer Architecture Project</span>
-                        <p>
-                            Custom 8-bit CPU designed in Logisim with a custom Python assembler. Built core components
-                            involving the ALU, Registers, and Control Unit.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span><span>Logisim</span><span>Assembly</span>
+                        <!-- Window Body: 3D Spinning App Icons Grid -->
+                        <div class="awge-window-body">
+                            <!-- Top Row Icons -->
+                            <div class="awge-icons-row-top">
+                                <!-- 3D Resume Icon (Spinning Paper Document) -->
+                                <a id="btn-resume" class="awge-app-icon" href="Resumes/Christian_Lencsak_Updated_Resume__2_.pdf" target="_blank" title="View Resume (PDF)">
+                                    <div class="icon-canvas-wrapper">
+                                        <canvas id="icon-resume-canvas" class="icon-canvas"></canvas>
+                                    </div>
+                                    <span class="awge-icon-label label-yellow">RESUME</span>
+                                </a>
+
+                                <!-- 3D Projects Icon (Spinning Retro Computer) -->
+                                <a id="btn-projects" class="awge-app-icon" href="projects.html" title="View Projects">
+                                    <div class="icon-canvas-wrapper">
+                                        <canvas id="icon-projects-canvas" class="icon-canvas"></canvas>
+                                    </div>
+                                    <span class="awge-icon-label label-blue">PROJECTS</span>
+                                </a>
+                            </div>
+
+                            <!-- Bottom Row Icons -->
+                            <div class="awge-icons-row-bottom">
+                                <!-- 3D Internships Icon (Spinning Executive Briefcase) -->
+                                <a id="btn-internships" class="awge-app-icon" href="experience.html" title="View Internships">
+                                    <div class="icon-canvas-wrapper">
+                                        <canvas id="icon-internships-canvas" class="icon-canvas"></canvas>
+                                    </div>
+                                    <span class="awge-icon-label label-green">INTERNSHIPS</span>
+                                </a>
+
+                                <!-- 3D About Me Icon (Spinning Orange Avatar Dude) -->
+                                <a id="btn-about" class="awge-app-icon" href="about.html" title="About Christian">
+                                    <div class="icon-canvas-wrapper">
+                                        <canvas id="icon-about-canvas" class="icon-canvas"></canvas>
+                                    </div>
+                                    <span class="awge-icon-label label-orange">ABOUT ME</span>
+                                </a>
+
+                                <!-- 3D Contact Icon (Spinning 90s Pager) -->
+                                <a id="btn-contact" class="awge-app-icon" href="contact.html" title="Contact Me">
+                                    <div class="icon-canvas-wrapper">
+                                        <canvas id="icon-contact-canvas" class="icon-canvas"></canvas>
+                                    </div>
+                                    <span class="awge-icon-label label-green">CONTACT</span>
+                                </a>
+                            </div>
                         </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
                     </div>
-                </a>
-                <!-- Carbon Compass Project -->
-                <a href="project_carbon.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/carbon_compass.png" alt="Carbon Compass picture">
-                    </div>
-                    <div class="card-content">
-                        <h3>Carbon Compass</h3>
-                        <span class="badge">Codepath Intro to Web Development</span>
-                        <p>
-                            My first web development project showcasing a sample platform for connecting communities to
-                            environmental volunteer opportunities.
-                        </p>
-                        <div class="tags">
-                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+
+                    <!-- Desktop Footer (Matching AWGE Home Layout) -->
+                    <div class="awge-desktop-footer">
+                        <p class="awge-footer-copy">&#169;&nbsp;&nbsp;2026&nbsp;&nbsp;CHRISTIAN'S PORTFOLIO</p>
+                        <div class="awge-footer-links">
+                            <span class="awge-footer-link">Stevens Institute of Technology</span>
+                            <span>&#8226;</span>
+                            <span class="awge-footer-link">Computer Science</span>
+                            <button id="awge-standby-btn" class="awge-standby-btn" title="Return to Start Screen">[ STANDBY ]</button>
                         </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
                     </div>
-                </a>
+                </div>
 
             </div>
         </div>
-    </section>
+    </div>
 
-    <footer>
-        <div class="container footer-content">
-            <p class="copyright">+1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2025 Christian Lencsak.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <!-- Three.js (Local offline library) -->
+    <script src="js/three.min.js"></script>
+    <script src="script.js?v=8"></script>
 </body>
 
 </html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Christian Lencsak</title>
+    <meta name="description"
+        content="Projects by Christian Lencsak - AI Systems, Full-Stack Applications, Hardware, and Architecture.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .project-card .project-image-placeholder {
+            height: 200px;
+            overflow: hidden;
+            border-top-left-radius: 16px;
+            border-top-right-radius: 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .project-card .project-image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover .project-image-placeholder img {
+            transform: scale(1.04);
+        }
+
+        .project-tech-header {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(0, 242, 255, 0.12), rgba(112, 0, 255, 0.18));
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        .project-tech-icon {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            filter: drop-shadow(0 0 12px rgba(0, 242, 255, 0.5));
+        }
+
+        .project-tech-tagline {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            color: var(--accent-primary);
+            text-transform: uppercase;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            padding: 1.5rem;
+        }
+
+        .card-content p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.55;
+            margin-bottom: 1.25rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="index.html#desktop">CL</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html#desktop">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Internships</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="spacer" style="height: 80px;"></div>
+
+    <section id="projects-page" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: -1.5rem auto 3.5rem auto; font-size: 1.1rem;">
+                A collection of AI-driven applications, full-stack systems, hardware prototypes, and computer architecture designs.
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- BugHunter -->
+                <div class="card project-card">
+                    <div class="project-image-placeholder">
+                        <div class="project-tech-header" style="background: linear-gradient(135deg, rgba(235, 105, 23, 0.18), rgba(255, 0, 90, 0.22));">
+                            <span class="project-tech-icon">&#128030;</span>
+                            <span class="project-tech-tagline" style="color: #ff5533;">AI Static Analyzer</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>BugHunter: AI-Driven Static Analysis Web Application</h3>
+                        <span class="badge" style="background: rgba(235, 105, 23, 0.15); color: #ff7733;">April 2026 – May 2026</span>
+                        <p>
+                            Addresses alert fatigue caused by standalone C/C++ static analyzers by cross-validating Cppcheck and Clang Static Analyzer findings. Features a FastAPI normalization backend, Google Gemini API explanations, and a React dashboard with inline source highlighting.
+                        </p>
+                        <div class="tags">
+                            <span>React</span><span>FastAPI</span><span>C/C++</span><span>Gemini AI</span><span>Cppcheck</span><span>Clang</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BroDex -->
+                <div class="card project-card">
+                    <div class="project-image-placeholder">
+                        <div class="project-tech-header" style="background: linear-gradient(135deg, rgba(0, 242, 255, 0.18), rgba(0, 150, 255, 0.22));">
+                            <span class="project-tech-icon">&#128065;</span>
+                            <span class="project-tech-tagline">Real-Time Facial Vision</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>BroDex: Full-Stack Human Pokedex</h3>
+                        <span class="badge">April 2026</span>
+                        <p>
+                            A handheld, Pokédex-style device combining embedded firmware with real-time computer vision for instant facial identification. Runs InsightFace (ONNX) on FastAPI with cosine similarity across 90+ members, bridging physical Arduino buttons to browser navigation over WebSockets.
+                        </p>
+                        <div class="tags">
+                            <span>FastAPI</span><span>InsightFace</span><span>ONNX</span><span>OpenCV</span><span>Arduino</span><span>WebSockets</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rally Project -->
+                <a href="project_rally.html" class="card project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-image-placeholder">
+                        <img src="images/rally3.png" alt="Rally AI Social Calendar screenshot">
+                    </div>
+                    <div class="card-content">
+                        <h3>Rally — AI Social Calendar</h3>
+                        <span class="badge">QuackHacks 2026</span>
+                        <p>
+                            Eliminates manual retyping of event flyers into calendars. Converts TikTok and Instagram screenshots into structured calendar entries using Google Gemini AI, built as a full-stack Next.js PWA with Supabase and Vercel CI/CD in under 24 hours.
+                        </p>
+                        <div class="tags">
+                            <span>React</span><span>Next.js</span><span>Google Gemini</span><span>Supabase</span><span>PWA</span>
+                        </div>
+                        <p class="click-prompt">Click to find out more &rarr;</p>
+                    </div>
+                </a>
+
+                <!-- D.A.N.I.E.L. Project -->
+                <a href="project_daniel.html" class="card project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-image-placeholder">
+                        <img src="images/danielPic.png" alt="D.A.N.I.E.L. Alarm Clock">
+                    </div>
+                    <div class="card-content">
+                        <h3>D.A.N.I.E.L. - Runaway Alarm Clock</h3>
+                        <span class="badge">MakeNJIT 2025 - 3rd Place</span>
+                        <p>
+                            "Don’t Attempt Napping, I’m Everywhere, Loser!" — An autonomous IoT alarm clock that physically navigates away from the sleeper when it rings. Features motor drivers, obstacle detection, and remote controls.
+                        </p>
+                        <div class="tags">
+                            <span>Arduino</span><span>ESP32</span><span>IoT</span><span>C++</span><span>Robotics</span>
+                        </div>
+                        <p class="click-prompt">Click to find out more &rarr;</p>
+                    </div>
+                </a>
+
+                <!-- QuackTrack Project -->
+                <a href="project_quacktrack.html" class="card project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-image-placeholder">
+                        <img src="images/quackTrack.png" alt="QuackTrack Job Platform">
+                    </div>
+                    <div class="card-content">
+                        <h3>QuackTrack - AI Job Search Helper</h3>
+                        <span class="badge">QuackHacks 2025</span>
+                        <p>
+                            Full-stack AI platform simplifying the tech job hunt. Features automated resume feedback and matching against live postings, integrated web scraping, and realistic mock interview simulations.
+                        </p>
+                        <div class="tags">
+                            <span>React</span><span>Flask</span><span>Python</span><span>AI/ML</span><span>Web Scraping</span>
+                        </div>
+                        <p class="click-prompt">Click to find out more &rarr;</p>
+                    </div>
+                </a>
+
+                <!-- 8-bit CPU Project -->
+                <a href="project_cpu.html" class="card project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-image-placeholder">
+                        <img src="images/cpuPic.png" alt="8-bit CPU schematic">
+                    </div>
+                    <div class="card-content">
+                        <h3>8-bit CPU Built from Scratch</h3>
+                        <span class="badge">Computer Architecture Project</span>
+                        <p>
+                            Custom 8-bit CPU designed from gate-level logic in Logisim paired with a custom Python assembler. Implemented core components including 8-bit ALU, general-purpose registers, program counter, and control unit.
+                        </p>
+                        <div class="tags">
+                            <span>Python</span><span>Logisim</span><span>Assembly</span><span>Digital Logic</span>
+                        </div>
+                        <p class="click-prompt">Click to find out more &rarr;</p>
+                    </div>
+                </a>
+
+                <!-- Carbon Compass Project -->
+                <a href="project_carbon.html" class="card project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-image-placeholder">
+                        <img src="images/carbon_compass.png" alt="Carbon Compass platform">
+                    </div>
+                    <div class="card-content">
+                        <h3>Carbon Compass</h3>
+                        <span class="badge">Codepath Web Development</span>
+                        <p>
+                            A community platform connecting local volunteers to environmental sustainability and conservation opportunities. Built with vanilla web technologies to deliver an accessible and responsive user experience.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span>
+                        </div>
+                        <p class="click-prompt">Click to find out more &rarr;</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="copyright">+1 (201)-509-9151<br>
+                clencsak7@gmail.com<br>
+                &copy; 2026 Christian Lencsak.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
