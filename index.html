@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Christian's Portfolio | AWGE OS</title>
     <meta name="description" content="Portfolio of Christian Lencsak - Computer Science, Software Validation, and AI.">
-    <link rel="stylesheet" href="awge.css?v=8">
+    <link rel="stylesheet" href="awge.css?v=9">
+    <link rel="stylesheet" href="retro-console.css?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -22,6 +23,7 @@
 
         <!-- Inside Cathode Ray Tube Viewport -->
         <div class="crt-tube-viewport">
+            <div id="tv-screen-content">
 
             <!-- ===================================================================
                  SCREEN 1: LANDING SCREEN (Soft White Grain + Halftone Logo)
@@ -75,11 +77,6 @@
                         <!-- Top Title Bar -->
                         <div class="awge-window-navbar">
                             <span class="awge-window-logo">CHRISTIAN</span>
-                            <div class="awge-window-controls">
-                                <span class="awge-win-ctrl-btn">_</span>
-                                <span class="awge-win-ctrl-btn">&#9633;</span>
-                                <span class="awge-win-ctrl-btn">&#10005;</span>
-                            </div>
                         </div>
 
                         <!-- Window Body: 3D Spinning App Icons Grid -->
@@ -87,7 +84,7 @@
                             <!-- Top Row Icons -->
                             <div class="awge-icons-row-top">
                                 <!-- 3D Resume Icon (Spinning Paper Document) -->
-                                <a id="btn-resume" class="awge-app-icon" href="Resumes/Christian_Lencsak_Updated_Resume__2_.pdf" target="_blank" title="View Resume (PDF)">
+                                <a id="btn-resume" class="awge-app-icon" href="resume.html" title="View Resume">
                                     <div class="icon-canvas-wrapper">
                                         <canvas id="icon-resume-canvas" class="icon-canvas"></canvas>
                                     </div>
@@ -139,7 +136,6 @@
                             <span class="awge-footer-link">Stevens Institute of Technology</span>
                             <span>&#8226;</span>
                             <span class="awge-footer-link">Computer Science</span>
-                            <button id="awge-standby-btn" class="awge-standby-btn" title="Return to Start Screen">[ STANDBY ]</button>
                         </div>
                     </div>
                 </div>
@@ -147,10 +143,12 @@
             </div>
         </div>
     </div>
+</div>
 
     <!-- Three.js (Local offline library) -->
     <script src="js/three.min.js"></script>
     <script src="script.js?v=8"></script>
+    <script src="tv-router.js"></script>
 </body>
 
 </html>

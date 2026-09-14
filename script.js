@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     initAwgeMasterExperience();
 });
+window.initAwgeMasterExperience = initAwgeMasterExperience;
 
 /* ==========================================================================
    AWGE RETRO CRT TV & DESKTOP OS LOGIC (ASAP ROCKY / AWGE AESTHETIC)
@@ -87,6 +88,7 @@ function initAwgeMasterExperience() {
             console.debug('Audio note:', e);
         }
     };
+    window.awgePlaySound = playSound;
 
     // 2. Halftone Logo Canvas Renderer ("CHRISTIAN'S PORTFOLIO")
     const renderHalftoneLogo = () => {
@@ -496,9 +498,13 @@ function initAwgeMasterExperience() {
             const href = icon.getAttribute('href');
             if (href && !href.startsWith('#')) {
                 e.preventDefault();
-                setTimeout(() => {
-                    window.location.href = href;
-                }, 130);
+                if (window.tvRouterNavigate) {
+                    window.tvRouterNavigate(href);
+                } else {
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 130);
+                }
             }
         });
     });

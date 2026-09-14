@@ -1,255 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Christian Lencsak</title>
-    <meta name="description"
-        content="Projects by Christian Lencsak - AI Systems, Full-Stack Applications, Hardware, and Architecture.">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Software &amp; Hardware Projects by Christian Lencsak — AI, Full-Stack, Embedded, Security.">
+    <link rel="stylesheet" href="awge.css?v=12">
+    <link rel="stylesheet" href="retro-console.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-        .project-card .project-image-placeholder {
-            height: 200px;
+        .project-gallery-deck {
+            margin-top: 14px;
+            border-top: 1px dashed var(--crt-border-light);
+            padding-top: 12px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-top: 8px;
+        }
+        .gallery-item {
+            background: #000;
+            border: 1px solid var(--crt-border);
+            padding: 4px;
+            border-radius: 2px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-height: 160px;
             overflow: hidden;
-            border-top-left-radius: 16px;
-            border-top-right-radius: 16px;
-            background: rgba(255, 255, 255, 0.03);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
-
-        .project-card .project-image-placeholder img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.3s ease;
+        .gallery-item img {
+            max-width: 100%;
+            max-height: 150px;
+            object-fit: contain;
+            transition: transform 0.2s ease;
         }
-
-        .project-card:hover .project-image-placeholder img {
+        .gallery-item img:hover {
             transform: scale(1.04);
-        }
-
-        .project-tech-header {
-            width: 100%;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, rgba(0, 242, 255, 0.12), rgba(112, 0, 255, 0.18));
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            position: relative;
-        }
-
-        .project-tech-icon {
-            font-size: 2.8rem;
-            margin-bottom: 0.5rem;
-            filter: drop-shadow(0 0 12px rgba(0, 242, 255, 0.5));
-        }
-
-        .project-tech-tagline {
-            font-family: var(--font-heading);
-            font-size: 0.85rem;
-            letter-spacing: 2px;
-            color: var(--accent-primary);
-            text-transform: uppercase;
-        }
-
-        .card-content {
-            display: flex;
-            flex-direction: column;
-            flex-grow: 1;
-            padding: 1.5rem;
-        }
-
-        .card-content p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.55;
-            margin-bottom: 1.25rem;
         }
     </style>
 </head>
+<body class="tv-subpage-body">
+<div id="tv-master-wrapper">
+    <div class="awge-tube-border"></div>
+    <div class="crt-tube-viewport">
+        <div class="tv-tube-screen">
+            <div class="desktop-scanlines"></div>
+            <div class="desktop-vignette"></div>
 
-<body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html#desktop">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html#desktop">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="experience.html">Internships</a></li>
-            <li><a href="projects.html" class="active">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+            <div class="tv-subpage-container crt-mode">
+                <div class="crt-kiosk-shell">
+                    
+                    <!-- Top CRT Nav Bar -->
+                    <div class="crt-top-bar">
+                        <div class="crt-mode-badge">
+                            <span style="color:var(--accent-blue);">MODE 02 // SOFTWARE LIBRARY</span>
+                        </div>
+                        <a href="index.html" class="crt-back-btn">‹ BACK TO MENU</a>
+                    </div>
 
-    <div class="spacer" style="height: 80px;"></div>
+                    <!-- Stage Content -->
+                    <div class="crt-content-stage">
+                        <div class="projects-library-layout">
+                            
+                            <!-- Cartridges Shelf Selector -->
+                            <div class="cartridges-shelf" id="cart-shelf">
+                                <div class="cartridge-item active" onclick="selectCartridge('bughunter', this)">
+                                    <span class="cartridge-label">BugHunter</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('brodex', this)">
+                                    <span class="cartridge-label">BroDex</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('rally', this)">
+                                    <span class="cartridge-label">Rally</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('daniel', this)">
+                                    <span class="cartridge-label">D.A.N.I.E.L</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('quacktrack', this)">
+                                    <span class="cartridge-label">QuackTrack</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('cpu', this)">
+                                    <span class="cartridge-label">8-Bit CPU</span>
+                                </div>
+                                <div class="cartridge-item" onclick="selectCartridge('carbon', this)">
+                                    <span class="cartridge-label">CarbonCompass</span>
+                                </div>
+                            </div>
 
-    <section id="projects-page" class="section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <p style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: -1.5rem auto 3.5rem auto; font-size: 1.1rem;">
-                A collection of AI-driven applications, full-stack systems, hardware prototypes, and computer architecture designs.
-            </p>
+                            <!-- Central Project Display Deck -->
+                            <div class="project-reader-deck" id="proj-deck">
+                                <div class="project-header-row">
+                                    <div class="project-title-group">
+                                        <div>
+                                            <div class="project-name-text" id="deck-title">BugHunter.exe</div>
+                                            <div style="font-size:0.8rem;color:var(--crt-muted);" id="deck-subtitle">C/C++ Static Analysis Normalization &amp; AI Explanations</div>
+                                        </div>
+                                    </div>
+                                    <div class="project-time-badge" id="deck-badge">April 2026 – May 2026</div>
+                                </div>
 
-            <div class="projects-grid">
+                                <div class="dossier-text" id="deck-desc" style="font-size:0.9rem;line-height:1.6;">
+                                    Addresses alert fatigue caused by standalone C/C++ static analyzers by cross-validating Cppcheck and Clang Static Analyzer findings. Features a FastAPI normalization backend, Google Gemini API explanations, and a React dashboard with inline source highlighting.
+                                </div>
 
-                <!-- BugHunter -->
-                <div class="card project-card">
-                    <div class="project-image-placeholder">
-                        <div class="project-tech-header" style="background: linear-gradient(135deg, rgba(235, 105, 23, 0.18), rgba(255, 0, 90, 0.22));">
-                            <span class="project-tech-icon">&#128030;</span>
-                            <span class="project-tech-tagline" style="color: #ff5533;">AI Static Analyzer</span>
+                                <div>
+                                    <div style="font-family:var(--font-header);font-size:0.85rem;color:var(--crt-muted);margin-bottom:6px;">TECHNOLOGIES USED</div>
+                                    <div class="tags-container" id="deck-tags">
+                                        <span class="tag-badge">React</span>
+                                        <span class="tag-badge">FastAPI</span>
+                                        <span class="tag-badge">C/C++</span>
+                                        <span class="tag-badge">Gemini AI</span>
+                                        <span class="tag-badge">Cppcheck</span>
+                                        <span class="tag-badge">Clang</span>
+                                    </div>
+                                </div>
+
+                                <div class="project-action-bar" id="deck-actions">
+                                    <!-- Action buttons injected by JS -->
+                                </div>
+
+                                <!-- Image Gallery Deck at the bottom -->
+                                <div class="project-gallery-deck" id="deck-gallery-section" style="display:none;">
+                                    <div style="font-family:var(--font-header);font-size:0.85rem;color:var(--accent-blue);font-weight:700;">PROJECT GALLERY</div>
+                                    <div class="gallery-grid" id="deck-gallery-grid">
+                                        <!-- Images injected by JS -->
+                                    </div>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
-                    <div class="card-content">
-                        <h3>BugHunter: AI-Driven Static Analysis Web Application</h3>
-                        <span class="badge" style="background: rgba(235, 105, 23, 0.15); color: #ff7733;">April 2026 – May 2026</span>
-                        <p>
-                            Addresses alert fatigue caused by standalone C/C++ static analyzers by cross-validating Cppcheck and Clang Static Analyzer findings. Features a FastAPI normalization backend, Google Gemini API explanations, and a React dashboard with inline source highlighting.
-                        </p>
-                        <div class="tags">
-                            <span>React</span><span>FastAPI</span><span>C/C++</span><span>Gemini AI</span><span>Cppcheck</span><span>Clang</span>
+
+                    <!-- Bottom CRT Bar -->
+                    <div class="crt-bottom-bar">
+                        <div class="crt-nav-links">
+                            <a href="about.html" class="crt-nav-item">ABOUT</a>
+                            <a href="projects.html" class="crt-nav-item active">PROJECTS</a>
+                            <a href="experience.html" class="crt-nav-item">INTERNSHIPS</a>
+                            <a href="contact.html" class="crt-nav-item">CONTACT</a>
+                            <a href="resume.html" class="crt-nav-item">RESUME</a>
                         </div>
                     </div>
+
                 </div>
-
-                <!-- BroDex -->
-                <div class="card project-card">
-                    <div class="project-image-placeholder">
-                        <div class="project-tech-header" style="background: linear-gradient(135deg, rgba(0, 242, 255, 0.18), rgba(0, 150, 255, 0.22));">
-                            <span class="project-tech-icon">&#128065;</span>
-                            <span class="project-tech-tagline">Real-Time Facial Vision</span>
-                        </div>
-                    </div>
-                    <div class="card-content">
-                        <h3>BroDex: Full-Stack Human Pokedex</h3>
-                        <span class="badge">April 2026</span>
-                        <p>
-                            A handheld, Pokédex-style device combining embedded firmware with real-time computer vision for instant facial identification. Runs InsightFace (ONNX) on FastAPI with cosine similarity across 90+ members, bridging physical Arduino buttons to browser navigation over WebSockets.
-                        </p>
-                        <div class="tags">
-                            <span>FastAPI</span><span>InsightFace</span><span>ONNX</span><span>OpenCV</span><span>Arduino</span><span>WebSockets</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Rally Project -->
-                <a href="project_rally.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/rally3.png" alt="Rally AI Social Calendar screenshot">
-                    </div>
-                    <div class="card-content">
-                        <h3>Rally — AI Social Calendar</h3>
-                        <span class="badge">QuackHacks 2026</span>
-                        <p>
-                            Eliminates manual retyping of event flyers into calendars. Converts TikTok and Instagram screenshots into structured calendar entries using Google Gemini AI, built as a full-stack Next.js PWA with Supabase and Vercel CI/CD in under 24 hours.
-                        </p>
-                        <div class="tags">
-                            <span>React</span><span>Next.js</span><span>Google Gemini</span><span>Supabase</span><span>PWA</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
-
-                <!-- D.A.N.I.E.L. Project -->
-                <a href="project_daniel.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/danielPic.png" alt="D.A.N.I.E.L. Alarm Clock">
-                    </div>
-                    <div class="card-content">
-                        <h3>D.A.N.I.E.L. - Runaway Alarm Clock</h3>
-                        <span class="badge">MakeNJIT 2025 - 3rd Place</span>
-                        <p>
-                            "Don’t Attempt Napping, I’m Everywhere, Loser!" — An autonomous IoT alarm clock that physically navigates away from the sleeper when it rings. Features motor drivers, obstacle detection, and remote controls.
-                        </p>
-                        <div class="tags">
-                            <span>Arduino</span><span>ESP32</span><span>IoT</span><span>C++</span><span>Robotics</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
-
-                <!-- QuackTrack Project -->
-                <a href="project_quacktrack.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/quackTrack.png" alt="QuackTrack Job Platform">
-                    </div>
-                    <div class="card-content">
-                        <h3>QuackTrack - AI Job Search Helper</h3>
-                        <span class="badge">QuackHacks 2025</span>
-                        <p>
-                            Full-stack AI platform simplifying the tech job hunt. Features automated resume feedback and matching against live postings, integrated web scraping, and realistic mock interview simulations.
-                        </p>
-                        <div class="tags">
-                            <span>React</span><span>Flask</span><span>Python</span><span>AI/ML</span><span>Web Scraping</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
-
-                <!-- 8-bit CPU Project -->
-                <a href="project_cpu.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/cpuPic.png" alt="8-bit CPU schematic">
-                    </div>
-                    <div class="card-content">
-                        <h3>8-bit CPU Built from Scratch</h3>
-                        <span class="badge">Computer Architecture Project</span>
-                        <p>
-                            Custom 8-bit CPU designed from gate-level logic in Logisim paired with a custom Python assembler. Implemented core components including 8-bit ALU, general-purpose registers, program counter, and control unit.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span><span>Logisim</span><span>Assembly</span><span>Digital Logic</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
-
-                <!-- Carbon Compass Project -->
-                <a href="project_carbon.html" class="card project-card" style="text-decoration: none; color: inherit;">
-                    <div class="project-image-placeholder">
-                        <img src="images/carbon_compass.png" alt="Carbon Compass platform">
-                    </div>
-                    <div class="card-content">
-                        <h3>Carbon Compass</h3>
-                        <span class="badge">Codepath Web Development</span>
-                        <p>
-                            A community platform connecting local volunteers to environmental sustainability and conservation opportunities. Built with vanilla web technologies to deliver an accessible and responsive user experience.
-                        </p>
-                        <div class="tags">
-                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span>
-                        </div>
-                        <p class="click-prompt">Click to find out more &rarr;</p>
-                    </div>
-                </a>
-
             </div>
-        </div>
-    </section>
 
-    <footer>
-        <div class="container footer-content">
-            <p class="copyright">+1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2026 Christian Lencsak.</p>
         </div>
-    </footer>
+    </div>
+</div>
 
-    <script src="script.js"></script>
+<script>
+window.PROJECTS_DATA = {
+    bughunter: {
+        title: 'BugHunter.exe', subtitle: 'Static Analysis Normalization & AI Explanations',
+        badge: 'April 2026 – May 2026',
+        desc: 'Addresses alert fatigue caused by standalone C/C++ static analyzers by cross-validating Cppcheck and Clang Static Analyzer findings. Features a FastAPI normalization backend, Google Gemini API explanations, and a React dashboard with inline source highlighting.',
+        tags: ['React', 'FastAPI', 'C/C++', 'Gemini AI', 'Cppcheck', 'Clang'],
+        imgs: [], link: null
+    },
+    brodex: {
+        title: 'BroDex.exe', subtitle: 'Embedded Computer Vision Facial Identification Device',
+        badge: 'April 2026',
+        desc: 'A Pokédex-style device combining embedded firmware with real-time computer vision for instant facial identification. Runs InsightFace (ONNX) on FastAPI with cosine similarity across 90+ members, bridging physical Arduino buttons to browser navigation over WebSockets.',
+        tags: ['FastAPI', 'InsightFace', 'ONNX', 'OpenCV', 'Arduino', 'WebSockets'],
+        imgs: [], link: null
+    },
+    rally: {
+        title: 'Rally.exe', subtitle: 'AI Event Flyer to Calendar PWA',
+        badge: 'QuackHacks 2026',
+        desc: 'Eliminates manual retyping of event flyers into calendars. Converts TikTok and Instagram screenshots into structured calendar entries using Google Gemini AI. Built as a full-stack Next.js PWA with Supabase and Vercel CI/CD in under 24 hours.',
+        tags: ['React', 'Next.js', 'Google Gemini', 'Supabase', 'PWA'],
+        imgs: ['images/rally3.png', 'images/rally1.png', 'images/rally2.png'], link: 'project_rally.html'
+    },
+    daniel: {
+        title: 'D.A.N.I.E.L.exe', subtitle: 'Autonomous Escaping IoT Alarm Clock',
+        badge: 'MakeNJIT 2025 — 3rd Place',
+        desc: '"Don\'t Attempt Napping, I\'m Everywhere, Loser!" — An autonomous IoT alarm clock that physically navigates away when it rings. Features motor drivers, ultrasonic obstacle detection, and wireless remote controls.',
+        tags: ['Arduino', 'ESP32', 'IoT', 'C++', 'Robotics'],
+        imgs: ['images/danielPic.png', 'images/danielPic1.png', 'images/danielPic2.png'], link: 'project_daniel.html'
+    },
+    quacktrack: {
+        title: 'QuackTrack.exe', subtitle: 'AI Job Search & Interview Prep Platform',
+        badge: 'QuackHacks 2025',
+        desc: 'Full-stack AI platform simplifying the tech job hunt. Features automated resume feedback and matching against live postings, integrated web scraping, and realistic mock interview simulations.',
+        tags: ['React', 'Flask', 'Python', 'AI/ML', 'Web Scraping'],
+        imgs: ['images/quackTrack.png', 'images/quackTrackPic1.png', 'images/quackTrackPic2.png', 'images/quackTrackPic3.png'], link: 'project_quacktrack.html'
+    },
+    cpu: {
+        title: 'CPU_8bit.cct', subtitle: 'Custom Gate-Level 8-bit Architecture & Assembler',
+        badge: 'Computer Architecture Project',
+        desc: 'Custom 8-bit CPU designed from gate-level logic in Logisim paired with a custom Python assembler. Implemented core components including 8-bit ALU, general-purpose registers, program counter, and control unit.',
+        tags: ['Python', 'Logisim', 'Assembly', 'Digital Logic'],
+        imgs: ['images/cpuPic.png', 'images/cpuPic2.png'], link: 'project_cpu.html'
+    },
+    carbon: {
+        title: 'CarbonCompass.exe', subtitle: 'Environmental Volunteer Matching Platform',
+        badge: 'CodePath Web Dev',
+        desc: 'A community platform connecting local volunteers to environmental sustainability and conservation opportunities. Built with vanilla web technologies to deliver an accessible and responsive user experience.',
+        tags: ['HTML', 'CSS', 'JavaScript', 'UI/UX'],
+        imgs: ['images/carbon_compass.png', 'images/carbonCompass1 (1).png', 'images/carbonCompass2.png', 'images/carbonCompass3.png'], link: 'project_carbon.html'
+    }
+};
+
+window.selectCartridge = function(id, btn) {
+    const p = window.PROJECTS_DATA[id];
+    if (!p) return;
+
+    document.querySelectorAll('.cartridge-item').forEach(el => el.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+
+    document.getElementById('deck-title').textContent = p.title;
+    document.getElementById('deck-subtitle').textContent = p.subtitle;
+    document.getElementById('deck-badge').textContent = p.badge;
+    document.getElementById('deck-desc').textContent = p.desc;
+
+    document.getElementById('deck-tags').innerHTML = p.tags.map(t => `<span class="tag-badge" style="color:var(--accent-blue);">${t}</span>`).join('');
+
+    const actions = document.getElementById('deck-actions');
+    if (p.link) {
+        actions.innerHTML = `<a href="${p.link}" class="retro-btn" style="background:#092930;border-color:var(--accent-blue);color:var(--accent-blue);">📂 VIEW FULL PROJECT DETAILS →</a>`;
+    } else {
+        actions.innerHTML = `<span style="font-family:var(--font-pixel);font-size:0.6rem;color:var(--crt-muted);">PROJECT SUMMARY LOADED ABOVE</span>`;
+    }
+
+    const gallerySec = document.getElementById('deck-gallery-section');
+    const galleryGrid = document.getElementById('deck-gallery-grid');
+    if (p.imgs && p.imgs.length > 0) {
+        gallerySec.style.display = 'block';
+        galleryGrid.innerHTML = p.imgs.map(img => `<div class="gallery-item"><img src="${img}" alt="${p.title}"></div>`).join('');
+    } else {
+        gallerySec.style.display = 'none';
+        galleryGrid.innerHTML = '';
+    }
+};
+
+// Initial selection
+window.selectCartridge('bughunter', document.querySelector('.cartridge-item.active'));
+</script>
+<script src="script.js"></script>
 </body>
-
 </html>

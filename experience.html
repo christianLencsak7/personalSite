@@ -1,175 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Internships | Christian Lencsak</title>
-    <meta name="description" content="Internships and Volunteering - Christian Lencsak.">
-    <link rel="stylesheet" href="style.css">
+    <title>Internships &amp; Experience | Christian Lencsak</title>
+    <meta name="description" content="Work Log &amp; Internships of Christian Lencsak — Bressler Amery &amp; Ross, Jaguar Land Rover, LAN Associates.">
+    <link rel="stylesheet" href="awge.css?v=12">
+    <link rel="stylesheet" href="retro-console.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
+<body class="tv-subpage-body">
+<div id="tv-master-wrapper">
+    <div class="awge-tube-border"></div>
+    <div class="crt-tube-viewport">
+        <div class="tv-tube-screen">
+            <div class="desktop-scanlines"></div>
+            <div class="desktop-vignette"></div>
 
-<body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html#desktop">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html#desktop">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="experience.html" class="active">Internships</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+            <div class="tv-subpage-container crt-mode">
+                <div class="crt-kiosk-shell">
+                    
+                    <!-- Top CRT Nav Bar -->
+                    <div class="crt-top-bar">
+                        <div class="crt-mode-badge">
+                            <span style="color:var(--accent-gold);">MODE 03 // WORK ARCHIVE</span>
+                        </div>
+                        <a href="index.html" class="crt-back-btn">‹ BACK TO MENU</a>
+                    </div>
 
-    <div class="spacer" style="height: 80px;"></div>
+                    <!-- Stage Content -->
+                    <div class="crt-content-stage">
+                        <div class="archive-timeline-layout">
+                            
+                            <!-- Category Switcher Tabs -->
+                            <div class="retro-tabs-bar">
+                                <button class="retro-tab-btn active" id="btn-internships" onclick="switchExperienceTab('internships')">INTERNSHIPS</button>
+                                <button class="retro-tab-btn" id="btn-leadership" onclick="switchExperienceTab('leadership')">LEADERSHIP &amp; VOLUNTEERING</button>
+                            </div>
 
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Internships</h2>
+                            <!-- INTERNSHIPS SECTION -->
+                            <div id="sec-internships" style="display:flex;flex-direction:column;gap:12px;">
+                                
+                                <!-- Card 1: Bressler -->
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">Information Technology Intern</div>
+                                            <div class="dossier-company">Bressler, Amery &amp; Ross, P.C. — Parsippany, NJ</div>
+                                        </div>
+                                        <div class="dossier-date">MAY 2026 – AUG 2026</div>
+                                    </div>
+                                    <ul class="dossier-bullets">
+                                        <li><strong>SQL Analytics Dashboard:</strong> Built a SQL-driven dashboard tracking ticket close times, volume, and submitter/closer activity — enabling the finance team to identify workflow bottlenecks and monitor performance.</li>
+                                        <li><strong>Bash Scripting &amp; Automation:</strong> Wrote Bash scripts to automate firm-wide WinZip deployment and extract invoice data into the finance system, eliminating manual data entry.</li>
+                                        <li><strong>Monitoring &amp; Security Remediation:</strong> Configured automated alerts for CPU, memory, and security thresholds across firm devices, enabling proactive issue detection with automatic remediation or IT ticket escalation.</li>
+                                    </ul>
+                                </div>
 
-            <div class="card experience-card">
-                <div class="card-header">
-                    <h3>Information Technology Intern</h3>
-                    <span class="company">Bressler, Amery & Ross, P.C.</span>
-                    <span class="date">May 2026 – August 2026</span>
-                </div>
-                <div class="card-body">
-                    <ul class="feature-list">
-                        <li>
-                            <strong>SQL Analytics Dashboard:</strong> Built a SQL-driven dashboard tracking ticket close times, volume, and submitter/closer activity, enabling the finance team to identify workflow bottlenecks and monitor performance in recurring meetings.
-                        </li>
-                        <li>
-                            <strong>Bash Scripting & Automation:</strong> Wrote Bash scripts to automate firm-wide WinZip deployment and extract invoice data into the finance system, eliminating a manual, repetitive data-entry process.
-                        </li>
-                        <li>
-                            <strong>Monitoring & Security Remediation:</strong> Configured automated alerts for CPU, memory, and security thresholds across firm devices, enabling proactive issue detection through automatic remediation or IT ticket escalation.
-                        </li>
-                    </ul>
-                </div>
-            </div>
+                                <!-- Card 2: JLR -->
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">Software Validation Intern</div>
+                                            <div class="dossier-company">Jaguar Land Rover (JLR) — Mahwah, NJ</div>
+                                        </div>
+                                        <div class="dossier-date">JUN 2025 – AUG 2025</div>
+                                    </div>
+                                    <ul class="dossier-bullets">
+                                        <li><strong>Connected Car &amp; Infotainment Validation:</strong> Worked on the Connected Diagnostic &amp; Quality team validating in-vehicle infotainment systems and automotive software workflows.</li>
+                                        <li><strong>Scripting, Flashing &amp; Debugging:</strong> Wrote batch scripts to automate log collection and file transfers; flashed ECUs (VCMs, VDCs, CCCMs, ADSPs) using Corvus, Logcatcher, debug boards, and reTerminals.</li>
+                                        <li><strong>Rig Setup &amp; Hardware Work:</strong> Installed ARMS versions on reTerminals, prepared test rigs for shipment, added USB hubs, and performed hands-on wiring — including stripping, soldering, and testing Fakra-to-USB connections.</li>
+                                        <li><strong>Connectivity &amp; Feature Testing:</strong> Validated Bluetooth, CarPlay, Alexa, AM/FM, SiriusXM, voice control, and CCF features; documented 20+ bugs for engineering analysis.</li>
+                                        <li><strong>Research &amp; Documentation:</strong> Researched SOME/IP and Raspberry Pi integration, authored internal setup and audio configuration guides, and documented wiring standards.</li>
+                                    </ul>
+                                    <div class="dossier-photos">
+                                        <img src="images/jlr_pic.jpg" alt="JLR Test Rig">
+                                        <img src="images/jlr_pic2.jpg" alt="JLR Rig Wiring">
+                                    </div>
+                                </div>
 
-            <div class="card experience-card">
-                <div class="card-header">
-                    <h3>Software Validation Intern</h3>
-                    <span class="company">Jaguar Land Rover (JLR)</span>
-                    <span class="date">June 2025 - August 2025</span>
-                </div>
-                <div class="card-body">
-                    <ul class="feature-list">
-                        <li>
-                            <strong>Connected Car & Infotainment Validation:</strong>
-                            Worked on the Connected Diagnostic & Quality team validating in-vehicle infotainment
-                            systems, gaining hands-on exposure to real-world automotive software workflows.
-                        </li>
-                        <li>
-                            <strong>Scripting, Flashing & Debugging:</strong>
-                            Wrote batch scripts to automate log collection and file transfers; flashed and updated ECUs
-                            (VCMs, VDCs, CCCMs, ADSPs) using Corvus, Logcatcher, debug boards, and pi reTerminals,
-                            troubleshooting failed flashes alongside engineers.
-                        </li>
-                        <li>
-                            <strong>Rig Setup & Hardware Work:</strong>
-                            Installed ARMS versions on reTerminals, mobilized and prepared test rigs for shipment, added
-                            USB hubs for accessibility, and performed hands-on wiring—including stripping, soldering,
-                            and testing Fakra-to-USB connections.
-                        </li>
-                        <li>
-                            <strong>Connectivity & Feature Testing:</strong>
-                            Validated Bluetooth, CarPlay, Alexa, AM/FM, SiriusXM, voice control, and CCF features across
-                            rigs and test vehicles; collected logs from failing features and documented 20+ bugs for
-                            engineering analysis.
-                        </li>
-                        <li>
-                            <strong>Research & Documentation:</strong>
-                            Researched SOME/IP and Raspberry Pi integration, authored internal setup and audio
-                            configuration guides, and documented wiring standards to improve onboarding and rig
-                            reliability.
-                        </li>
-                    </ul>
-                    <div class="photo-showcase">
-                        <h4>Internship Pictures</h4>
-                        <div class="photo-grid">
-                            <img src="images/jlr_pic.jpg" alt="JLR test rig">
-                            <img src="images/jlr_pic2.jpg" alt="Rig wiring and soldering">
+                                <!-- Card 3: LAN -->
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">Civil Engineering Intern</div>
+                                            <div class="dossier-company">LAN Associates</div>
+                                        </div>
+                                        <div class="dossier-date">SEP 2022 – JUN 2023</div>
+                                    </div>
+                                    <ul class="dossier-bullets">
+                                        <li>Collaborated with multidisciplinary engineers (civil, environmental, chemical, mechanical) on infrastructure development and urban planning projects.</li>
+                                        <li>Conducted legal research on building regulations for rivers and sight triangles, ensuring compliance with local zoning and environmental laws.</li>
+                                        <li>Designed and modified site plans in AutoCAD, including nursing home layouts and ADA-compliant parking disability ramps.</li>
+                                        <li>Performed soil infiltration testing to evaluate water absorption capacity for commercial patio construction.</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <!-- LEADERSHIP SECTION -->
+                            <div id="sec-leadership" style="display:none;flex-direction:column;gap:12px;">
+                                
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">President</div>
+                                            <div class="dossier-company">Order of Omega Honor Society</div>
+                                        </div>
+                                        <div class="dossier-date">MAY 2026 – PRESENT</div>
+                                    </div>
+                                    <p class="dossier-text" style="padding:0 8px;">
+                                        Leading the Stevens chapter of Order of Omega, coordinating academic honor initiatives, community service, and campus leadership events.
+                                    </p>
+                                </div>
+
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">CS 115 Course Assistant</div>
+                                            <div class="dossier-company">Stevens Institute of Technology</div>
+                                        </div>
+                                        <div class="dossier-date">AUG 2026 – PRESENT</div>
+                                    </div>
+                                    <p class="dossier-text" style="padding:0 8px;">
+                                        Assisting students in Introduction to Computer Science in Python, holding weekly lab office hours, and grading programming assignments.
+                                    </p>
+                                </div>
+
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">Resident Assistant (RA)</div>
+                                            <div class="dossier-company">Stevens Institute of Technology</div>
+                                        </div>
+                                        <div class="dossier-date">AUG 2026 – PRESENT</div>
+                                    </div>
+                                    <p class="dossier-text" style="padding:0 8px;">
+                                        Fostering community safety, resolving student conflict, managing residential facilities, and organizing campus community events.
+                                    </p>
+                                </div>
+
+                                <div class="dossier-card">
+                                    <div class="dossier-header">
+                                        <div>
+                                            <div class="dossier-role">Bergen Tech Hackathon Judge</div>
+                                            <div class="dossier-company">Volunteer Judge</div>
+                                        </div>
+                                        <div class="dossier-date">2025</div>
+                                    </div>
+                                    <p class="dossier-text" style="padding:0 8px;">
+                                        Evaluated high school hacker project submissions on technical complexity, UI/UX execution, and innovation.
+                                    </p>
+                                </div>
+
+                            </div>
+
                         </div>
                     </div>
-                </div>
-            </div>
 
-            <div class="card experience-card">
-                <div class="card-header">
-                    <h3>Civil Engineering Intern</h3>
-                    <span class="company">LAN Associates</span>
-                    <span class="date">September 2022 - June 2023</span>
-                </div>
-                <div class="card-body">
-                    <ul class="feature-list">
-                        <li>Collaborated with multidisciplinary engineers (civil, environmental, chemical, and
-                            mechanical) on diverse projects, gaining hands-on experience in infrastructure development
-                            and urban planning.</li>
-                        <li>Conducted legal research on building regulations for rivers and sight triangles, ensuring
-                            compliance with local zoning and environmental laws.</li>
-                        <li>Designed and modified site plans in AutoCAD, including a nursing home layout and
-                            accessibility improvements such as ADA-compliant disability ramps in parking lots.</li>
-                        <li>Performed soil infiltration testing to evaluate water absorption capacity for a patio
-                            construction project outside a grocery store.</li>
-                    </ul>
+                    <!-- Bottom CRT Bar -->
+                    <div class="crt-bottom-bar">
+                        <div class="crt-nav-links">
+                            <a href="about.html" class="crt-nav-item">ABOUT</a>
+                            <a href="projects.html" class="crt-nav-item">PROJECTS</a>
+                            <a href="experience.html" class="crt-nav-item active">INTERNSHIPS</a>
+                            <a href="contact.html" class="crt-nav-item">CONTACT</a>
+                            <a href="resume.html" class="crt-nav-item">RESUME</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
         </div>
-    </section>
+    </div>
+</div>
 
-    <section id="volunteering" class="section">
-        <div class="container">
-            <h2 class="section-title">Leadership & Volunteering</h2>
-            <div class="card" style="margin-bottom: 1.5rem;">
-                <h3>Order of Omega Greek Leadership Honor Society — President</h3>
-                <span class="date" style="color: var(--text-secondary); font-size: 0.9rem;">May 2026 – Present</span>
-                <p style="margin-top: 0.5rem; color: var(--text-secondary);">Leading the premier leadership honor society representing the top Greek student leaders on campus.</p>
-            </div>
-            <div class="card" style="margin-bottom: 1.5rem;">
-                <h3>CS 115: Introduction to Computer Science — Course Assistant</h3>
-                <span class="date" style="color: var(--text-secondary); font-size: 0.9rem;">August 2026 – Present</span>
-                <p style="margin-top: 0.5rem; color: var(--text-secondary);">Mentoring undergraduate students in Python, core algorithms, data structures, and debugging best practices.</p>
-            </div>
-            <div class="card" style="margin-bottom: 1.5rem;">
-                <h3>Resident Assistant</h3>
-                <span class="date" style="color: var(--text-secondary); font-size: 0.9rem;">August 2026 – Present</span>
-                <p style="margin-top: 0.5rem; color: var(--text-secondary);">Fostering community engagement, conflict resolution, and resident safety for Stevens students.</p>
-            </div>
-            <div class="card">
-                <h3>Bergen Tech Hackathon Judge</h3>
-                <span class="date" style="color: var(--text-secondary); font-size: 0.9rem;">2025</span>
-                <p style="margin-top: 0.5rem; color: var(--text-secondary);">
-                    Volunteered as a judge for high school projects ranging from cybersecurity tools to emergency
-                    response apps. It was incredible to give back to the school that started my journey and see the
-                    innovation of the next generation.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container footer-content">
-            <p class="copyright">+1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2026 Christian Lencsak.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script>
+window.switchExperienceTab = function(tabId) {
+    if (tabId === 'internships') {
+        document.getElementById('sec-internships').style.display = 'flex';
+        document.getElementById('sec-leadership').style.display = 'none';
+        document.getElementById('btn-internships').classList.add('active');
+        document.getElementById('btn-leadership').classList.remove('active');
+    } else {
+        document.getElementById('sec-internships').style.display = 'none';
+        document.getElementById('sec-leadership').style.display = 'flex';
+        document.getElementById('btn-internships').classList.remove('active');
+        document.getElementById('btn-leadership').classList.add('active');
+    }
+};
+</script>
+<script src="script.js"></script>
 </body>
-
 </html>

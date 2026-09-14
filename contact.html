@@ -1,61 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Christian Lencsak</title>
-    <meta name="description"
-        content="Contact Christian Lencsak - Software Validation, Cybersecurity, and Web Development.">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Contact Christian Lencsak — Software Engineer, Cybersecurity, Stevens Institute of Technology.">
+    <link rel="stylesheet" href="awge.css?v=12">
+    <link rel="stylesheet" href="retro-console.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
+<body class="tv-subpage-body">
+<div id="tv-master-wrapper">
+    <div class="awge-tube-border"></div>
+    <div class="crt-tube-viewport">
+        <div class="tv-tube-screen">
+            <div class="desktop-scanlines"></div>
+            <div class="desktop-vignette"></div>
 
-<body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html#desktop">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html#desktop">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="experience.html">Internships</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+            <div class="tv-subpage-container crt-mode">
+                <div class="crt-kiosk-shell">
+                    
+                    <!-- Top CRT Nav Bar -->
+                    <div class="crt-top-bar">
+                        <div class="crt-mode-badge">
+                            <span class="mode-icon">✉️</span>
+                            <span style="color:var(--accent-green);">MODE 04 // COMMS STATION</span>
+                        </div>
+                        <a href="index.html" class="crt-back-btn">‹ BACK TO MENU</a>
+                    </div>
 
-    <div class="spacer" style="height: 80px;"></div>
+                    <!-- Stage Content -->
+                    <div class="crt-content-stage">
+                        <div class="comms-station-layout">
+                            
+                            <!-- Comms Objects Grid (5 Tiles: Email, LinkedIn, GitHub, Phone, Location) -->
+                            <div class="comms-grid">
+                                
+                                <!-- Email -->
+                                <div class="comms-tile">
+                                    <div class="comms-tile-icon">📧</div>
+                                    <div class="comms-tile-title">EMAIL</div>
+                                    <div class="comms-tile-sub">clencsak7@gmail.com</div>
+                                    <div style="display:flex;gap:6px;margin-top:auto;">
+                                        <a href="mailto:clencsak7@gmail.com" class="retro-btn" style="background:#092e16;border-color:var(--accent-green);color:var(--accent-green);">Send ✉️</a>
+                                        <button class="retro-btn" onclick="copyComms('clencsak7@gmail.com', this)">Copy</button>
+                                    </div>
+                                </div>
 
-    <section id="contact-page" class="section">
-        <div class="container" style="text-align: center;">
-            <h2 class="section-title">Let's Connect</h2>
-            <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 2rem;">I'm currently open to work and project opportunities!</p>
-            <div class="social-links" style="justify-content: center;">
-                <a href="https://www.linkedin.com/in/clencsak/" target="_blank" class="social-btn">LinkedIn</a>
-                <a href="mailto:clencsak7@gmail.com" class="social-btn">Email</a>
-                <a href="https://github.com/christianLencsak7" target="_blank" class="social-btn">GitHub</a>
+                                <!-- LinkedIn -->
+                                <div class="comms-tile">
+                                    <div class="comms-tile-icon">💼</div>
+                                    <div class="comms-tile-title">LINKEDIN</div>
+                                    <div class="comms-tile-sub">/in/clencsak</div>
+                                    <a href="https://www.linkedin.com/in/clencsak/" target="_blank" class="retro-btn" style="margin-top:auto;">Open ↗</a>
+                                </div>
+
+                                <!-- GitHub -->
+                                <div class="comms-tile">
+                                    <div class="comms-tile-icon">🐙</div>
+                                    <div class="comms-tile-title">GITHUB</div>
+                                    <div class="comms-tile-sub">christianLencsak7</div>
+                                    <a href="https://github.com/christianLencsak7" target="_blank" class="retro-btn" style="margin-top:auto;">View Code ↗</a>
+                                </div>
+
+                                <!-- Phone -->
+                                <div class="comms-tile">
+                                    <div class="comms-tile-icon">📞</div>
+                                    <div class="comms-tile-title">PHONE</div>
+                                    <div class="comms-tile-sub">+1 (201) 509-9151</div>
+                                    <div style="display:flex;gap:6px;margin-top:auto;">
+                                        <a href="tel:+12015099151" class="retro-btn" style="background:#092e16;border-color:var(--accent-green);color:var(--accent-green);">Call ☎️</a>
+                                        <button class="retro-btn" onclick="copyComms('+12015099151', this)">Copy</button>
+                                    </div>
+                                </div>
+
+                                <!-- Location -->
+                                <div class="comms-tile">
+                                    <div class="comms-tile-icon">📍</div>
+                                    <div class="comms-tile-title">LOCATION</div>
+                                    <div class="comms-tile-sub">Hoboken, NJ &bull; NYC Metro</div>
+                                    <span style="font-family:var(--font-pixel);font-size:0.55rem;color:var(--crt-muted);margin-top:auto;">RELOCATION READY</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Bottom CRT Bar -->
+                    <div class="crt-bottom-bar">
+                        <div class="crt-nav-links">
+                            <a href="about.html" class="crt-nav-item">ABOUT</a>
+                            <a href="projects.html" class="crt-nav-item">PROJECTS</a>
+                            <a href="experience.html" class="crt-nav-item">INTERNSHIPS</a>
+                            <a href="contact.html" class="crt-nav-item active">CONTACT</a>
+                            <a href="resume.html" class="crt-nav-item">RESUME</a>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-        </div>
-    </section>
 
-    <footer style="margin-top: auto;">
-        <div class="container footer-content">
-            <p class="copyright">+1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2026 Christian Lencsak.</p>
         </div>
-    </footer>
+    </div>
+</div>
 
-    <script src="script.js"></script>
+<script>
+window.copyComms = function(text, btn) {
+    const orig = btn.textContent;
+    function ok() {
+        btn.textContent = 'Copied!';
+        btn.style.color = 'var(--accent-green)';
+        setTimeout(() => { btn.textContent = orig; btn.style.color = ''; }, 2000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(ok).catch(fallback);
+    } else { fallback(); }
+    function fallback() {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.cssText = 'position:fixed;opacity:0;';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); ok(); } catch(e){}
+        document.body.removeChild(ta);
+    }
+};
+</script>
+<script src="script.js"></script>
 </body>
-
 </html>

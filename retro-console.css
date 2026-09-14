@@ -1,0 +1,667 @@
+/* ==========================================================================
+   RETRO CONSOLE / KIOSK PORTFOLIO SYSTEM (CRT THEMED SUBPAGES)
+   ========================================================================== */
+
+:root {
+    --crt-bg: #0d0f14;
+    --crt-panel-bg: #161922;
+    --crt-panel-inset: #0a0b0f;
+    --crt-border: #33394b;
+    --crt-border-light: #525b78;
+    --crt-text: #e2e8f0;
+    --crt-muted: #94a3b8;
+    
+    /* Accents from 3D Menu Icons */
+    --accent-orange: #ff6b00;
+    --accent-blue: #00ccaa;
+    --accent-gold: #d4af37;
+    --accent-green: #00e676;
+    --accent-yellow: #ffd700;
+    
+    --font-pixel: 'Press Start 2P', monospace;
+    --font-header: 'Chakra Petch', sans-serif;
+    --font-body: 'Outfit', sans-serif;
+}
+
+/* Base resets inside CRT viewport */
+.tv-subpage-container.crt-mode {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    background: var(--crt-bg);
+    color: var(--crt-text);
+    font-family: var(--font-body);
+    overflow: hidden;
+    position: relative;
+    user-select: none;
+}
+
+/* Master Kiosk Shell Frame */
+.crt-kiosk-shell {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--crt-border-light);
+    background: var(--crt-panel-bg);
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.6), 0 0 20px rgba(0, 0, 0, 0.8);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Top Universal CRT Navigation Header */
+.crt-top-bar {
+    height: 36px;
+    background: #0f1118;
+    border-bottom: 2px solid var(--crt-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    flex-shrink: 0;
+}
+
+.crt-mode-badge {
+    font-family: var(--font-pixel);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.crt-mode-badge .mode-icon {
+    font-size: 0.9rem;
+}
+
+.crt-back-btn {
+    font-family: var(--font-pixel);
+    font-size: 0.68rem;
+    color: #ffffff;
+    background: #252a38;
+    border: 1px solid var(--crt-border-light);
+    padding: 5px 12px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
+
+.crt-back-btn:hover {
+    background: var(--accent-orange);
+    color: #000000;
+    border-color: var(--accent-yellow);
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.7);
+}
+
+/* Main Viewport Content Area */
+.crt-content-stage {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Custom Scrollbar for Retro Feel */
+.crt-content-stage::-webkit-scrollbar {
+    width: 8px;
+}
+.crt-content-stage::-webkit-scrollbar-track {
+    background: var(--crt-panel-inset);
+    border-left: 1px solid var(--crt-border);
+}
+.crt-content-stage::-webkit-scrollbar-thumb {
+    background: var(--crt-border-light);
+}
+.crt-content-stage::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-orange);
+}
+
+/* Bottom Universal CRT Footer Quick-Nav */
+.crt-bottom-bar {
+    height: 32px;
+    background: #090a0e;
+    border-top: 2px solid var(--crt-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    flex-shrink: 0;
+    font-family: var(--font-header);
+    font-size: 0.8rem;
+}
+
+.crt-nav-links {
+    display: flex;
+    gap: 6px;
+}
+
+.crt-nav-item {
+    color: var(--crt-muted);
+    text-decoration: none;
+    padding: 3px 8px;
+    border: 1px solid transparent;
+    font-size: 0.72rem;
+    font-family: var(--font-pixel);
+    transition: all 0.15s ease;
+}
+
+.crt-nav-item:hover, .crt-nav-item.active {
+    color: #ffffff;
+    background: #1c2233;
+    border-color: var(--crt-border-light);
+}
+
+.crt-nav-item.active {
+    border-color: var(--accent-yellow);
+    color: var(--accent-yellow);
+}
+
+.crt-sys-status {
+    font-family: var(--font-pixel);
+    font-size: 0.6rem;
+    color: var(--accent-green);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.crt-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-green);
+    box-shadow: 0 0 6px var(--accent-green);
+    animation: blinker 1.2s infinite;
+}
+
+/* ==========================================================================
+   MODE 1: ABOUT ME (CHARACTER DOSSIER)
+   ========================================================================== */
+.about-dossier-grid {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 16px;
+    height: 100%;
+}
+
+@media (max-width: 700px) {
+    .about-dossier-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.profile-card-panel {
+    background: var(--crt-panel-inset);
+    border: 2px solid var(--crt-border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-avatar-frame {
+    width: 140px;
+    height: 140px;
+    border: 3px solid var(--accent-orange);
+    padding: 4px;
+    background: #000;
+    position: relative;
+    box-shadow: 0 0 12px rgba(255, 107, 0, 0.3);
+    margin-bottom: 12px;
+}
+
+.profile-avatar-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-title {
+    font-family: var(--font-header);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent-orange);
+    margin: 4px 0 2px 0;
+}
+
+.profile-subtitle {
+    font-family: var(--font-pixel);
+    font-size: 0.6rem;
+    color: var(--crt-muted);
+    margin-bottom: 10px;
+}
+
+.profile-stat-box {
+    width: 100%;
+    background: #11141d;
+    border: 1px solid var(--crt-border);
+    padding: 8px;
+    margin-top: 8px;
+    font-size: 0.78rem;
+    text-align: left;
+}
+
+.profile-stat-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    border-bottom: 1px dashed #242938;
+}
+.profile-stat-row:last-child {
+    border-bottom: none;
+}
+.stat-label { color: var(--crt-muted); font-weight: 600; }
+.stat-val { color: #fff; font-weight: 700; }
+
+.dossier-main-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.retro-tabs-bar {
+    display: flex;
+    gap: 4px;
+    border-bottom: 2px solid var(--crt-border);
+}
+
+.retro-tab-btn {
+    font-family: var(--font-pixel);
+    font-size: 0.65rem;
+    padding: 6px 12px;
+    background: #12151f;
+    border: 1px solid var(--crt-border);
+    border-bottom: none;
+    color: var(--crt-muted);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.retro-tab-btn.active, .retro-tab-btn:hover {
+    background: var(--crt-panel-bg);
+    color: var(--accent-orange);
+    border-color: var(--accent-orange);
+}
+
+.dossier-tab-content {
+    background: var(--crt-panel-inset);
+    border: 1px solid var(--crt-border);
+    padding: 14px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.retro-section-title {
+    font-family: var(--font-header);
+    font-size: 1rem;
+    color: var(--accent-orange);
+    border-bottom: 1px solid var(--crt-border);
+    padding-bottom: 4px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dossier-text {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.tag-badge {
+    font-family: var(--font-header);
+    font-size: 0.75rem;
+    background: #1d2333;
+    color: var(--accent-orange);
+    border: 1px solid var(--crt-border-light);
+    padding: 3px 8px;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   MODE 2: PROJECTS (CARTRIDGE LIBRARY)
+   ========================================================================== */
+.projects-library-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 100%;
+}
+
+.cartridges-shelf {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    flex-shrink: 0;
+}
+.cartridges-shelf::-webkit-scrollbar {
+    height: 6px;
+}
+
+.cartridge-item {
+    flex: 0 0 125px;
+    background: #121622;
+    border: 2px solid var(--crt-border);
+    padding: 8px 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    box-shadow: 2px 2px 0px rgba(0,0,0,0.4);
+}
+
+.cartridge-item:hover {
+    border-color: var(--accent-blue);
+    transform: translateY(-2px);
+}
+
+.cartridge-item.active {
+    border-color: var(--accent-blue);
+    background: #182338;
+    box-shadow: 0 0 10px rgba(0, 204, 170, 0.4);
+}
+
+.cartridge-icon {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+.cartridge-label {
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    text-align: center;
+    color: var(--crt-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.project-reader-deck {
+    flex: 1;
+    background: var(--crt-panel-inset);
+    border: 2px solid var(--crt-border);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.project-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--crt-border);
+    padding-bottom: 8px;
+}
+
+.project-title-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-icon-large {
+    font-size: 2rem;
+}
+
+.project-name-text {
+    font-family: var(--font-header);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+}
+
+.project-time-badge {
+    font-family: var(--font-pixel);
+    font-size: 0.6rem;
+    color: var(--accent-gold);
+    background: #1a1e2b;
+    border: 1px solid var(--crt-border);
+    padding: 4px 8px;
+}
+
+.project-media-frame {
+    width: 100%;
+    max-height: 220px;
+    background: #000;
+    border: 1px solid var(--crt-border-light);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-media-frame img {
+    max-width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+}
+
+.project-action-bar {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.retro-btn {
+    font-family: var(--font-pixel);
+    font-size: 0.65rem;
+    background: #1f273b;
+    color: #ffffff;
+    border: 1px solid var(--crt-border-light);
+    padding: 8px 14px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s ease;
+}
+
+.retro-btn:hover {
+    background: var(--accent-blue);
+    color: #000;
+    border-color: #fff;
+}
+
+/* ==========================================================================
+   MODE 3: INTERNSHIPS (WORK ARCHIVE)
+   ========================================================================== */
+.archive-timeline-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.dossier-card {
+    background: var(--crt-panel-inset);
+    border: 2px solid var(--crt-border);
+    padding: 12px 14px;
+    position: relative;
+    transition: border-color 0.2s ease;
+}
+
+.dossier-card:hover {
+    border-color: var(--accent-gold);
+}
+
+.dossier-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--crt-border);
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+}
+
+.dossier-icon {
+    font-size: 1.8rem;
+}
+
+.dossier-role {
+    font-family: var(--font-header);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+}
+
+.dossier-company {
+    font-size: 0.9rem;
+    color: #e2e8f0;
+    font-weight: 600;
+}
+
+.dossier-date {
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    color: var(--crt-muted);
+    margin-left: auto;
+}
+
+.dossier-bullets {
+    padding-left: 18px;
+    margin: 6px 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+}
+
+.dossier-bullets li {
+    margin-bottom: 6px;
+}
+
+.dossier-photos {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.dossier-photos img {
+    height: 100px;
+    border: 1px solid var(--crt-border-light);
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   MODE 4: CONTACT (COMMS STATION)
+   ========================================================================== */
+.comms-station-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    height: 100%;
+}
+
+.comms-status-banner {
+    background: #07150a;
+    border: 1px solid var(--accent-green);
+    color: var(--accent-green);
+    font-family: var(--font-pixel);
+    font-size: 0.65rem;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 0 0 8px rgba(0, 230, 118, 0.2);
+}
+
+.comms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.comms-tile {
+    background: var(--crt-panel-inset);
+    border: 2px solid var(--crt-border);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.15s ease;
+}
+
+.comms-tile:hover {
+    border-color: var(--accent-green);
+    box-shadow: 0 0 10px rgba(0, 230, 118, 0.25);
+    transform: translateY(-2px);
+}
+
+.comms-tile-icon {
+    font-size: 2rem;
+    margin-bottom: 6px;
+}
+
+.comms-tile-title {
+    font-family: var(--font-header);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent-green);
+    margin-bottom: 2px;
+}
+
+.comms-tile-sub {
+    font-family: var(--font-pixel);
+    font-size: 0.58rem;
+    color: var(--crt-muted);
+    margin-bottom: 10px;
+    word-break: break-all;
+}
+
+/* ==========================================================================
+   MODE 5: RESUME (DOCUMENT VIEWER)
+   ========================================================================== */
+.resume-viewer-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.resume-toolbar {
+    display: flex;
+    gap: 10px;
+    background: var(--crt-panel-inset);
+    border: 1px solid var(--crt-border);
+    padding: 8px;
+    align-items: center;
+}
+
+.resume-frame-container {
+    flex: 1;
+    border: 2px solid var(--crt-border);
+    background: #000;
+    overflow: hidden;
+}
+
+.resume-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}

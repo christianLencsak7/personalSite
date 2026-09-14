@@ -1,80 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Christian Lencsak</title>
-    <meta name="description"
-        content="About Christian Lencsak - Software Validation, Cybersecurity, and Web Development.">
-    <link rel="stylesheet" href="style.css">
+    <title>About Me | Christian Lencsak</title>
+    <meta name="description" content="About Christian Lencsak — Computer Science Student, Software Engineer, Stevens Institute of Technology.">
+    <link rel="stylesheet" href="awge.css?v=12">
+    <link rel="stylesheet" href="retro-console.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
-        rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
+<body class="tv-subpage-body">
+<div id="tv-master-wrapper">
+    <div class="awge-tube-border"></div>
+    <div class="crt-tube-viewport">
+        <div class="tv-tube-screen">
+            <div class="desktop-scanlines"></div>
+            <div class="desktop-vignette"></div>
 
-<body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html#desktop">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html#desktop">Home</a></li>
-            <li><a href="about.html" class="active">About</a></li>
-            <li><a href="experience.html">Internships</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+            <div class="tv-subpage-container crt-mode">
+                <div class="crt-kiosk-shell">
+                    
+                    <!-- Top CRT Nav Bar -->
+                    <div class="crt-top-bar">
+                        <div class="crt-mode-badge">
+                            <span style="color:var(--accent-orange);">MODE 01 // ABOUT ME</span>
+                        </div>
+                        <a href="index.html" class="crt-back-btn">‹ BACK TO MENU</a>
+                    </div>
 
-    <div class="spacer" style="height: 80px;"></div>
+                    <!-- Stage Content -->
+                    <div class="crt-content-stage">
+                        <div class="about-dossier-grid">
+                            
+                            <!-- Left: Profile Card -->
+                            <div class="profile-card-panel">
+                                <div class="profile-avatar-frame">
+                                    <img src="images/about__me.jpg" alt="Christian Lencsak">
+                                </div>
+                                <div class="profile-title">CHRISTIAN LENCSAK</div>
+                                <div class="profile-subtitle">CLASS OF 2027 • SOFTWARE ENGINEER</div>
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>
-                        I am currently a student at Stevens Institute of Technology, pursuing a B.S. in Computer Science
-                        with a Minor in Cybersecurity (3.62 GPA). My academic foundation includes coursework in Systems Programming,
-                        Linear Algebra, Database Management Systems, Agile Methodologies, Algorithms, and Cybersecurity.
-                    </p>
-                    <p>
-                        I have developed strong technical proficiency in languages including Python, C, C++, JavaScript, TypeScript, SQL, Java, and Bash, alongside modern frameworks like React, Node.js, FastAPI, Flask, and OpenCV.
-                    </p>
-                    <p>
-                        I am focused on the intersection of Blue Team operations, systems programming, and cloud architecture. My goal is to engineer proactive defense strategies, high-performance automated monitoring, and resilient full-stack applications.
-                    </p>
-                    <p>
-                        Outside of computers and classrooms, I like to thrift, hike, workout, read, play basketball,
-                        bake and cook for my family and friends! I'm currently reading the Red Rising series and I'm a
-                        big Miami Heat fan!
-                    </p>
-                </div>
-                <div class="about-image-placeholder" style="text-align: center;">
-                    <img src="images/about__me.jpg" alt="Christian Lencsak"
-                        style="max-height: 550px; width: auto; border-radius: 8px;">
+                                <div class="profile-stat-box">
+                                    <div class="profile-stat-row">
+                                        <span class="stat-label">SCHOOL</span>
+                                        <span class="stat-val">STEVENS INST</span>
+                                    </div>
+                                    <div class="profile-stat-row">
+                                        <span class="stat-label">MAJOR</span>
+                                        <span class="stat-val">B.S. COMP SCI</span>
+                                    </div>
+                                    <div class="profile-stat-row">
+                                        <span class="stat-label">MINOR</span>
+                                        <span class="stat-val">CYBERSECURITY</span>
+                                    </div>
+                                    <div class="profile-stat-row">
+                                        <span class="stat-label">GRADUATION</span>
+                                        <span class="stat-val" style="color:var(--accent-gold);">MAY 2027</span>
+                                    </div>
+                                    <div class="profile-stat-row">
+                                        <span class="stat-label">LOCATION</span>
+                                        <span class="stat-val">HOBOKEN, NJ</span>
+                                    </div>
+                                </div>
+
+                                <div style="margin-top:12px;width:100%;display:flex;flex-direction:column;gap:6px;">
+                                    <a href="contact.html" class="retro-btn" style="width:100%;box-sizing:border-color:var(--accent-orange);justify-content:center;">
+                                        GET IN TOUCH
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Right: Personal Bio & Statement -->
+                            <div class="dossier-main-panel">
+                                <div class="dossier-tab-content">
+                                    <h3 class="retro-section-title" style="color:var(--accent-orange);">ABOUT ME</h3>
+                                    
+                                    <p class="dossier-text">
+                                        I'm a Computer Science student at Stevens Institute of Technology graduating in May 2027. I'm mainly looking for software engineering roles, especially automotive software, robotics, computer vision, and other areas where software connects to something in the real world.
+                                    </p>
+                                    <p class="dossier-text">
+                                        Outside of CS, I like to thrift, play basketball, work out, bake, or read. I'm a huge Mets fan and a Miami Heat fan, so I'm watching one of them depending on the time of year. I've also been making my way through the Red Rising series recently.
+                                    </p>
+                                    <p class="dossier-text">
+                                        I've gotten to work on a pretty wide range of things so far, from testing vehicle software at Jaguar Land Rover to building projects with AI, Raspberry Pis, computer vision, and full-stack web development. I think that's what made me realize I don't want to limit myself to just one area of software. I like building things, figuring out why something isn't working, and actually being able to see the result of what I worked on.
+                                    </p>
+                                    <p class="dossier-text">
+                                        I'm hoping to stay around New York City or the Northeast after graduating, but I'm open to moving for the right opportunity. I'm especially interested in companies working on cars, robotics, AI, infrastructure, or other products where the software has a real impact outside of just the screen.
+                                    </p>
+
+                                    <h3 class="retro-section-title" style="margin-top:16px;color:var(--accent-orange);">CORE STACK</h3>
+                                    <div class="tags-container">
+                                        <span class="tag-badge">Python</span>
+                                        <span class="tag-badge">C / C++</span>
+                                        <span class="tag-badge">JavaScript / TypeScript</span>
+                                        <span class="tag-badge">React</span>
+                                        <span class="tag-badge">Next.js</span>
+                                        <span class="tag-badge">FastAPI</span>
+                                        <span class="tag-badge">OpenCV / InsightFace</span>
+                                        <span class="tag-badge">Arduino / Raspberry Pi</span>
+                                        <span class="tag-badge">Docker</span>
+                                        <span class="tag-badge">SQL</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Bottom CRT Bar -->
+                    <div class="crt-bottom-bar">
+                        <div class="crt-nav-links">
+                            <a href="about.html" class="crt-nav-item active">ABOUT</a>
+                            <a href="projects.html" class="crt-nav-item">PROJECTS</a>
+                            <a href="experience.html" class="crt-nav-item">INTERNSHIPS</a>
+                            <a href="contact.html" class="crt-nav-item">CONTACT</a>
+                            <a href="resume.html" class="crt-nav-item">RESUME</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
-        </div>
-    </section>
 
-    <footer>
-        <div class="container footer-content">
-            <p class="copyright">
-                +1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2026 Christian Lencsak.</p>
         </div>
-    </footer>
+    </div>
+</div>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>

@@ -7,38 +7,53 @@
     <title>Carbon Compass | Christian Lencsak</title>
     <meta name="description" content="Carbon Compass - Environmental Volunteering Platform.">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="awge.css?v=10">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
         rel="stylesheet">
 </head>
 
-<body>
-    <nav class="navbar">
-        <div class="logo"><a href="index.html#desktop">CL</a></div>
-        <ul class="nav-links">
-            <li><a href="index.html#desktop">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="experience.html">Internships</a></li>
-            <li><a href="projects.html" class="active">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
+<body class="tv-subpage-body">
+    <!-- Master CRT Television Wrapper -->
+    <div id="tv-master-wrapper">
+        <!-- Physical Outer TV Bezel Frame Overlay (Cleaned, No Logo) -->
+        <div class="awge-tube-border"></div>
 
-    <div class="spacer" style="height: 80px;"></div>
+        <!-- Inside Cathode Ray Tube Viewport -->
+        <div class="crt-tube-viewport">
+            <div class="tv-tube-screen">
+                <div class="desktop-scanlines"></div>
+                <div class="desktop-vignette"></div>
 
-    <section class="section">
-        <div class="container">
-            <a href="projects.html"
-                style="display: inline-block; margin-bottom: 2rem; color: var(--accent-primary);">
-                ← Back to Projects
-            </a>
+                <!-- Scrollable CRT Screen Content -->
+                <div class="tv-subpage-container">
+                    <nav class="tv-navbar">
+                        <div class="tv-nav-left">
+                            <a href="index.html#desktop" class="tv-nav-logo" title="Back to AWGE OS Desktop">&#9664; AWGE OS</a>
+                        </div>
+                        <div class="tv-nav-links">
+                            <a href="index.html#desktop" class="tv-nav-link">Home</a>
+                            <a href="projects.html" class="tv-nav-link active">Projects</a>
+                            <a href="experience.html" class="tv-nav-link">Internships</a>
+                            <a href="about.html" class="tv-nav-link">About</a>
+                            <a href="contact.html" class="tv-nav-link">Contact</a>
+                            <a href="Resumes/Christian_Lencsak_Updated_Resume__2_.pdf" target="_blank" class="tv-nav-link tv-nav-resume">Resume</a>
+                        </div>
+                        <div class="tv-nav-controls">
+                            <span class="tv-ctrl-btn" title="Minimize">_</span>
+                            <span class="tv-ctrl-btn" title="Maximize">&#9633;</span>
+                            <a href="index.html#desktop" class="tv-ctrl-btn tv-ctrl-close" title="Return to Desktop">&#10005;</a>
+                        </div>
+                    </nav>
+
+                    <section class="section" style="padding-top: 0 !important;">
+                        <div class="container">
+                            <a href="projects.html"
+                                style="display: inline-block; margin-bottom: 1.5rem; color: var(--accent-primary); font-family: 'Press Start 2P', monospace; font-size: 0.75rem; text-decoration: none;">
+                                &#9664; Back to Projects
+                            </a>
 
             <div class="card experience-card">
                 <div class="card-header">
@@ -114,13 +129,18 @@
         </div>
     </section>
 
-    <footer>
-        <div class="container footer-content">
-            <p class="copyright">+1 (201)-509-9151<br>
-                clencsak7@gmail.com<br>
-                &copy; 2025 Christian Lencsak.</p>
+                    <footer>
+                        <div class="container footer-content">
+                            <p class="copyright">
+                                +1 (201)-509-9151 &bull; clencsak7@gmail.com<br>
+                                &copy; 2026 Christian Lencsak. All rights reserved.
+                            </p>
+                        </div>
+                    </footer>
+                </div>
+            </div>
         </div>
-    </footer>
+    </div>
 
     <script src="script.js"></script>
 </body>
